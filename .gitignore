@@ -1,0 +1,4 @@
+# Ignore only local/editor artifacts; the masked source bundle is intentional.
+__pycache__/
+*.pyc
+.DS_Store
